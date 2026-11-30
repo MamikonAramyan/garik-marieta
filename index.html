@@ -1631,6 +1631,8 @@
       margin-top: 4px;
       padding-top: 12px;
       border-top: 1px solid rgba(197, 168, 128, 0.2);
+      text-decoration: none;
+      cursor: pointer;
     }
 
     .footer-agency-caption {
@@ -1641,6 +1643,11 @@
       font-weight: 400;
       opacity: 0.85;
       margin: 0;
+      transition: color 0.25s ease;
+    }
+
+    .footer-agency-credits:hover .footer-agency-caption {
+      color: var(--gold-dark);
     }
 
     .footer-agency-logo {
@@ -1653,7 +1660,7 @@
       transition: opacity 0.3s ease, transform 0.3s ease;
     }
 
-    .footer-agency-logo:hover {
+    .footer-agency-credits:hover .footer-agency-logo {
       opacity: 1;
       transform: scale(1.03);
     }
@@ -2351,10 +2358,10 @@
     <!-- Footer -->
     <footer class="invitation-footer">
       <p class="footer-couple-text">Գարիկ &amp; Մարիետա • 15 Հունվարի</p>
-      <div class="footer-agency-credits">
+      <a href="https://amoremio.pro/" target="_blank" rel="noopener noreferrer" class="footer-agency-credits" title="AmoreMio — Invitations &amp; Guest Management">
         <span class="footer-agency-caption">Պատրաստված է AmoreMio գործակալության կողմից</span>
         <img class="footer-agency-logo" src="assets/icons/amoremio_logo.png" alt="AmoreMio - Invitations &amp; Guest Management" />
-      </div>
+      </a>
     </footer>
 
   </main>
