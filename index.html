@@ -1605,12 +1605,57 @@
     .invitation-footer {
       background: #FFFFFF;
       border-top: 1px solid #ECE7DE;
-      padding: 24px;
+      padding: 28px 20px 34px;
       text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .footer-couple-text {
       font-family: var(--font-secondary);
       font-size: 13px;
-      color: #9095A0;
+      color: #8C8275;
       letter-spacing: 0.5px;
+      margin: 0;
+    }
+
+    .footer-agency-credits {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      margin-top: 4px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(197, 168, 128, 0.2);
+    }
+
+    .footer-agency-caption {
+      font-family: var(--font-secondary);
+      font-size: 11px;
+      color: #A0988A;
+      letter-spacing: 0.5px;
+      font-weight: 400;
+      opacity: 0.85;
+      margin: 0;
+    }
+
+    .footer-agency-logo {
+      height: 28px;
+      width: auto;
+      max-width: 130px;
+      object-fit: contain;
+      display: block;
+      opacity: 0.75;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .footer-agency-logo:hover {
+      opacity: 1;
+      transform: scale(1.03);
     }
 
     /* ==========================================================================
@@ -2305,7 +2350,11 @@
 
     <!-- Footer -->
     <footer class="invitation-footer">
-      <p>Գարիկ &amp; Մարիետա • 15 Հունվարի</p>
+      <p class="footer-couple-text">Գարիկ &amp; Մարիետա • 15 Հունվարի</p>
+      <div class="footer-agency-credits">
+        <span class="footer-agency-caption">Պատրաստված է AmoreMio գործակալության կողմից</span>
+        <img class="footer-agency-logo" src="assets/icons/amoremio_logo.png" alt="AmoreMio - Invitations &amp; Guest Management" />
+      </div>
     </footer>
 
   </main>
